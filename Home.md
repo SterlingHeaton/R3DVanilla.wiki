@@ -17,12 +17,16 @@ This is a plugin intended for vanilla styled servers that run spigot.
   * **/note** replace \<note number\> \<note\>
   * **/note** last \<note\>
     * Replaces the last note you added.
-  * **/note view**
+  * **/note view** or **/notes**
     * View all of your notes.
 * **Single Player Sleep**
   * Allows the server to skip the night if only one player is sleeping.
   * Has a cancel feature just in case someone wants the night, this will also notify all sleeping players.
+  * Once a sleeping event gets canceled the plugin will switch to a majority "vote". This vote is controlled by how many people are sleeping. There is a custom option in the config to set your own percentage (default: 51).
+  * Majority sleeping will also ignore players that are currently AFK
 * **Afk**
+  * Afk works in two parts. After a certain amount of time thats specified in the config (5 minutes default), the plugin will mark you as afk, once you move, chat, open chests, ect... you will become un-afk.
+  * If you are afk fishing you will be marked as afk like normal. 
   * This command will notify everyone that you are now afk.
   * **/afk**
     * Simply type in /afk again to notify that you are back or just type in chat.

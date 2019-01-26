@@ -1,5 +1,5 @@
-# R3DVanilla
-This is a plugin intended for vanilla styled servers that run spigot.
+# R3DVanilla [WIKI updated: 1/26/19 - Plugin version: 1.3]
+Plugin aimed at enhancing vanilla experiences.
 ## Features
 * **Enderman Anti-Grief**
   * Stops endermen from stealing your stuff.
@@ -24,9 +24,14 @@ This is a plugin intended for vanilla styled servers that run spigot.
   * Has a cancel feature just in case someone wants the night, this will also notify all sleeping players.
   * Once a sleeping event gets canceled the plugin will switch to a majority "vote". This vote is controlled by how many people are sleeping. There is a custom option in the config to set your own percentage (default: 51).
   * Majority sleeping will also ignore players that are currently AFK
+* **Setting Spawn Point**
+  * Allows the player to set their spawn point by right-clicking on their bed while it's not night time.
 * **Afk**
   * Afk works in two parts. After a certain amount of time thats specified in the config (5 minutes default), the plugin will mark you as afk, once you move, chat, open chests, ect... you will become un-afk.
   * If you are afk fishing you will be marked as afk like normal. 
   * This command will notify everyone that you are now afk.
   * **/afk**
     * Simply type in /afk again to notify that you are back or just type in chat.
+* **Portal Calculator**
+  * A command to know where to build your portal in the nether or the overworld. If you are in the overworld, stand where you want your portal to be and type in the command, then you will get the exact coordiants to where you need to build your portal in the nether. If you are in the nether, stand where you want your portal to be and type in the command, then you will get the exact coordiants to where you will need to build your portal in the overworld.
+  * **/portal**

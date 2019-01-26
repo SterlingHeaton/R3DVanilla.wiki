@@ -1,4 +1,4 @@
-# R3DVanilla [WIKI updated: 1/26/19 - Plugin version: 1.3]
+# R3DVanilla
 Plugin aimed at enhancing vanilla experiences.
 ## Features
 * **Enderman Anti-Grief**
@@ -35,3 +35,5 @@ Plugin aimed at enhancing vanilla experiences.
 * **Portal Calculator**
   * A command to know where to build your portal in the nether or the overworld. If you are in the overworld, stand where you want your portal to be and type in the command, then you will get the exact coordiants to where you need to build your portal in the nether. If you are in the nether, stand where you want your portal to be and type in the command, then you will get the exact coordiants to where you will need to build your portal in the overworld.
   * **/portal**
+
+#### [WIKI updated: 1/26/19 - Plugin version: 1.3]

@@ -3,7 +3,7 @@ Simple AFK detection and command system to let others on the server know that yo
 
 ## Syntax
 ### Main Command
-/afk
+_/afk_
 
 ### Sub-Command
-/afk ghost
+_/afk ghost_

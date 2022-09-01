@@ -3,7 +3,7 @@ While this feature is kind of niche, it allows you to set notes via a command so
 
 ## Syntax
 ### Main Command
-/note
+_/note_
 
 ### Sub-Commands
 _/note add \<Note\>_ - Allows the player to add a note to their collection.

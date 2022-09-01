@@ -1,5 +1,5 @@
 # Stack Calculator
-Kind of does the opposite of Stack Calculator. Let's say you need 20,000 stone blocks for a project, well that number doesn't mean much. This command will tell you how many stacks of that item you need in terms of Shulker Boxes -> Stacks -> Items.
+Does the opposite of [Item Calculator](https://github.com/SterlingHeaton/R3DVanilla/wiki/Item-Calculator). Let's say you need 20,000 stone blocks for a project, well that number doesn't mean much. This command will tell you how many stacks of that item you need in terms of Shulker Boxes -> Stacks -> Items.
 
 ## Syntax
 ### Main Command

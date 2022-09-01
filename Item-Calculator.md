@@ -1,5 +1,5 @@
 # Item Calculator
-Ever wonder about the number of items you have of a specific item? Let's say you have 20 shulker boxes, 9 double chests, and 8 stacks of stone. How many items is that? Well, I don't know, but this command can tell you!
+Ever wonder about the number of items you have of a specific item? Let's say you have 20 shulker boxes, 9 double chests, and 8 stacks of stone. How many items is that? Well, I don't know, but this command can tell you! Does the opposite of the [Stack Calculator](https://github.com/SterlingHeaton/R3DVanilla/wiki/Stack-Calculator).
 
 ## Syntax
 ### Main Command
